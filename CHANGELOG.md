@@ -1,6 +1,22 @@
 Change log
 -----------
 
+# v9.1.5
+## (2026-11-28)
+
+
+<details>
+<summary> Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.1.5
+> ### (2026-11-28)
+> 
+> * hostapp-update-hooks: replace rollback identification with variable [Alex Gonzalez]
+> * tests: hup: capture hostapp-update stderr in the log [Alex Gonzalez]
+> 
+
+</details>
+
 # v9.1.4
 ## (2026-11-28)
 

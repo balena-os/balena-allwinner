@@ -1,4 +1,63 @@
 - commits:
+    - subject: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+      hash: dc71da43f54da1c097e97da92e931f5eb184ab61
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+        changelog-entry: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "hostapp-update-hooks: replace rollback identification with variable"
+              hash: d41bfb05723f6dd883b61a5d1b0583fbc20b63a8
+              body: >
+                The secure boot hook read the rollback-health ActiveState to
+                detect
+
+                a rollback. The unit reads activating during a rollback and
+                always active
+
+                after a commit.
+
+
+                Such guard lets a rollback queue a dbx update and skips the db
+                append on a
+
+                second HUP in the same boot bricking the device.
+
+
+                rollback-health now sets `ROLLBACK=1` when it runs the old
+                hooks. The
+
+                hook defaults to the forward path and logs the decision.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "tests: hup: capture hostapp-update stderr in the log"
+              hash: 8ae8c4e2de48edc2eae7d710f9c617cac2fea8d6
+              body: >
+                hostapp-update logs to stderr and leviathan returns stdout only,
+                so
+
+                the archived `hup.log` has always been empty.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+          version: meta-balena-9.1.5
+          title: ""
+          date: 2026-11-28T19:37:58.248Z
+  version: 9.1.5
+  title: ""
+  date: 2026-11-28T20:30:48.876Z
+- commits:
     - subject: Update layers/meta-balena to 543e70556c9adc2b71e3fbbb815482d46ae95330
       hash: caa1572062d1dc56677d12a3fc07ac9bc3cc4ed6
       body: Update layers/meta-balena
