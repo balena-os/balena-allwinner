@@ -1,6 +1,22 @@
 Change log
 -----------
 
+# v9.1.6
+## (2026-11-29)
+
+
+<details>
+<summary> Update layers/meta-balena to c40a92132afd7796a1c19ac088869864084cc7d7 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.1.6
+> ### (2026-11-29)
+> 
+> * hostapp: Narrow the manifest and SBOM asset globs [Kyle Harding]
+> * hostapp: Drop the rpi-eeprom secure-boot-lock asset [Kyle Harding]
+> 
+
+</details>
+
 # v9.1.5
 ## (2026-11-28)
 
