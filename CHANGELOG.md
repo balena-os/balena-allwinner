@@ -1,6 +1,23 @@
 Change log
 -----------
 
+# v9.2.0
+## (2026-11-30)
+
+
+<details>
+<summary> Update layers/meta-balena to 5592091f1cf5ba2aa8c6f95c38a668c82881ca05 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.2.0
+> ### (Invalid date)
+> 
+> * use CONFIG_TEST_FIRMWARE to test extra firmware feature [Yann CARDAILLAC]
+> * allows secureboot to use extra-firmware feature [Yann CARDAILLAC]
+> * extra firmware respects the interface with the supervisor and is sanitized [Yann CARDAILLAC]
+> 
+
+</details>
+
 # v9.1.6+rev1
 ## (2026-11-30)
 
