@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.1.6+rev1
+## (2026-11-30)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4 [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.44.6
+> ### (Invalid date)
+> 
+> * Update @balena/contrato to ^0.18.0 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.1.6
 ## (2026-11-29)
 
