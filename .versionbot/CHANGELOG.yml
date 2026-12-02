@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 55ff524ce25e1e24bc24421adfe3ec93384ebc73
+      hash: bf7967cfe30e27a51ba7329a1539ba2625f03599
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 55ff524ce25e1e24bc24421adfe3ec93384ebc73
+        changelog-entry: Update balena-yocto-scripts to 55ff524ce25e1e24bc24421adfe3ec93384ebc73
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update balena-io/balena-cli to v25.3.1
+              hash: 45403713036bf79b39268a32447977be85058131
+              body: |
+                Update balena-io/balena-cli from 25.2.46 to 25.3.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.9
+          title: ""
+          date: 2026-12-02T09:31:41.886Z
+  version: 9.2.0+rev3
+  title: ""
+  date: 2026-12-02T10:35:44.100Z
+- commits:
     - subject: Update balena-yocto-scripts to becc1a6d97aecb8af4e1a87d7dc8911c5fae3d85
       hash: 182b90265397f0aa6aa46f6dc4d5a23899a6e898
       body: Update balena-yocto-scripts
