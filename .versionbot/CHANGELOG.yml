@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
+      hash: ab2fb2870e5b571bfd55c093fda8bd6adcd6244d
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
+        changelog-entry: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update balena-io/balena-cli to v25.2.46
+              hash: ad359d73e600869ee83a97308b7f4abd3b2ae829
+              body: |
+                Update balena-io/balena-cli from 25.2.44 to 25.2.46
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.7
+          title: ""
+          date: 2026-12-02T01:49:50.107Z
+  version: 9.2.0+rev1
+  title: ""
+  date: 2026-12-02T02:44:50.430Z
+- commits:
     - subject: Update layers/meta-balena to 5592091f1cf5ba2aa8c6f95c38a668c82881ca05
       hash: c40f715e66a52e7bfe7398964b5926a355057d7a
       body: Update layers/meta-balena
