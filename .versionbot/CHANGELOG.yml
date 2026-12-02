@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to becc1a6d97aecb8af4e1a87d7dc8911c5fae3d85
+      hash: 182b90265397f0aa6aa46f6dc4d5a23899a6e898
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to becc1a6d97aecb8af4e1a87d7dc8911c5fae3d85
+        changelog-entry: Update balena-yocto-scripts to becc1a6d97aecb8af4e1a87d7dc8911c5fae3d85
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update fs-extra to v11
+              hash: 2bc67b490800f820bf296ad4e9dda314b325e569
+              body: |
+                Update fs-extra from 10.1.0 to 11.4.1
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.8
+          title: ""
+          date: 2026-12-02T05:40:02.756Z
+  version: 9.2.0+rev2
+  title: ""
+  date: 2026-12-02T06:50:35.776Z
+- commits:
     - subject: Update balena-yocto-scripts to 4e192e912a97f1d87a7a3bb92697898e7d81b878
       hash: ab2fb2870e5b571bfd55c093fda8bd6adcd6244d
       body: Update balena-yocto-scripts
