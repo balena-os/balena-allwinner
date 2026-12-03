@@ -1,4 +1,36 @@
 - commits:
+    - subject: Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d
+      hash: dd7e831f0380a703d2bbec760e19acc79091665a
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d
+        changelog-entry: Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "tests: cloud: remove wait for supervisor to be healthy again"
+              hash: fc42898a16b9a65428889998eae59239933e9aa2
+              body: >
+                Commit 6afa76b removed this check for the same reason, and
+
+                c42eda5 added it again. waitForSupervisorStable prevents the
+
+                restart race that c42eda5 addresses, and does not need this
+                check.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Ryan Cooke <ryan@balena.io>
+                signed-off-by: Ryan Cooke <ryan@balena.io>
+              author: Ryan Cooke
+              nested: []
+          version: meta-balena-9.3.1
+          title: ""
+          date: 2026-12-03T14:35:30.359Z
+  version: 9.3.1
+  title: ""
+  date: 2026-12-03T16:40:28.925Z
+- commits:
     - subject: Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa
       hash: e599189286971fb0566ab8a4af37bc1887b21f27
       body: Update balena-yocto-scripts

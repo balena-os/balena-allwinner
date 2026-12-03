@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.3.1
+## (2026-12-03)
+
+
+<details>
+<summary> Update layers/meta-balena to 2c75a94016fede62938a329562b3cffdd281329d [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.3.1
+> ### (2026-12-03)
+> 
+> * tests: cloud: remove wait for supervisor to be healthy again [Ryan Cooke]
+> 
+
+</details>
+
 # v9.3.0+rev1
 ## (2026-12-03)
 
