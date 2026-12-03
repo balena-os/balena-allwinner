@@ -1,4 +1,33 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa
+      hash: e599189286971fb0566ab8a4af37bc1887b21f27
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa
+        changelog-entry: Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update @balena/contrato to ^0.18.5
+              hash: 7f4b8075e9b57b7228d4b4eaafc8c33371550c9e
+              body: |
+                Includes the 0.18.4 fix allowing slugs to start with a digit.
+
+                This fixes the Build OS Contract step.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                signed-off-by: guille-vega <guillermo.vega@balena.io>
+              author: guille-vega
+              nested: []
+          version: balena-yocto-scripts-1.44.10
+          title: ""
+          date: 2026-12-03T08:07:20.276Z
+  version: 9.3.0+rev1
+  title: ""
+  date: 2026-12-03T08:49:33.828Z
+- commits:
     - subject: Update layers/meta-balena to 455f80c674d84ed5b8005efb6675aacd5d783ca5
       hash: 758d1a1b111d2cce9f7e39f5ef208fce9eac3afe
       body: Update layers/meta-balena
