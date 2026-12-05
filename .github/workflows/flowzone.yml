@@ -16,7 +16,7 @@ on:
 jobs:
   flowzone:
     name: Flowzone
-    uses: product-os/flowzone/.github/workflows/flowzone.yml@44663f18929b54c0572a925431f01cdfb91f3a2a # master
+    uses: product-os/flowzone/.github/workflows/flowzone.yml@60f570441992a6054a90780c42cbe2a6ad5452d1 # master
     # prevent duplicate workflow executions for pull_request and pull_request_target
     if: |
       (
