@@ -1,6 +1,11 @@
 Change log
 -----------
 
+# v9.3.2+rev1
+## (2026-12-05)
+
+* Update product-os/flowzone to 44663f18929b54c0572a925431f01cdfb91f3a2a [balena-renovate[bot]]
+
 # v9.3.2
 ## (2026-12-04)
 
