@@ -1,4 +1,19 @@
 - commits:
+    - subject: Update balena-os/github-workflows to
+        841f1c66e74a39a10b26869c7a10b5b0c57df46b
+      hash: 052441468e7c1bd978cb20ba6c166d083d177e26
+      body: Update balena-os/github-workflows
+      footer:
+        Changelog-entry: Update balena-os/github-workflows to
+          841f1c66e74a39a10b26869c7a10b5b0c57df46b
+        changelog-entry: Update balena-os/github-workflows to
+          841f1c66e74a39a10b26869c7a10b5b0c57df46b
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.3.5+rev1
+  title: ""
+  date: 2026-12-12T00:53:05.678Z
+- commits:
     - subject: Update layers/meta-balena to a5a9a808f885d90bde899d78209277657fb404aa
       hash: 3a7a2de952b110fedfc737e8fb9cd71377269f85
       body: Update layers/meta-balena
