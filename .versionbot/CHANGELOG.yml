@@ -1,4 +1,30 @@
 - commits:
+    - subject: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
+      hash: 1f32fd37d8dbef436fc405ac49de0fab6327fea6
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
+        changelog-entry: Update layers/meta-balena to d095ac89ea1800578f2ec10443c4d027d532f425
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update balena-engine to mlkem768 version
+              hash: 0c6d3cbf4706fa7e4d7286d645175d9ba88bd646
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Harald Fischer <harald@balena.io>
+                signed-off-by: Harald Fischer <harald@balena.io>
+              author: Harald Fischer
+              nested: []
+          version: meta-balena-9.4.3
+          title: ""
+          date: 2026-12-16T20:04:01.504Z
+  version: 9.4.3
+  title: ""
+  date: 2026-12-17T20:26:05.769Z
+- commits:
     - subject: Update balena-yocto-scripts to 39f8e18ebeb07aa7a8dbcaaa48bf3e3ae053c44e
       hash: eaa90f03d17b936323b8e30ffae089b3d7ba8cd9
       body: Update balena-yocto-scripts
