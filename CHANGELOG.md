@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.4
+## (2026-12-18)
+
+
+<details>
+<summary> Update layers/meta-balena to ab773028e8295a83e01e4bf2dec776f9f5b44632 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.4
+> ### (2026-12-18)
+> 
+> * conf/distro: Add udev-extraconf to BAD_RECOMMENDATIONS [Alexandru Costache]
+> 
+
+</details>
+
 # v9.4.3+rev1
 ## (2026-12-18)
 
