@@ -1,4 +1,32 @@
 - commits:
+    - subject: Update layers/meta-balena to cac0f39f8d2bc0cb22859786198a1f5caceb397b
+      hash: 288df090f6df3839fd2d86472144e9593961c407
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to cac0f39f8d2bc0cb22859786198a1f5caceb397b
+        changelog-entry: Update layers/meta-balena to cac0f39f8d2bc0cb22859786198a1f5caceb397b
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: fix kirstone exposure to cve-2026-13595
+              hash: e488c391b9b5e517280a3c3771abd288041d3230
+              body: |
+                backport patch https://github.com/util-linux/util-linux/commit/c0186f14fbdb02f64c8e0ba701ce727ea764ff4c
+                that fixes cve-2026-13595
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.6
+          title: ""
+          date: 2026-12-22T14:20:57.290Z
+  version: 9.4.6
+  title: ""
+  date: 2026-12-22T16:31:03.350Z
+- commits:
     - subject: Update layers/meta-balena to 19a92648fe89108270f96a9d50da5b423b57829b
       hash: 66a37c46db37aedaa3bf84bb0b000327c14409c2
       body: Update layers/meta-balena

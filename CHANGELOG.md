@@ -1,6 +1,21 @@
 Change log
 -----------
 
+# v9.4.6
+## (2026-12-22)
+
+
+<details>
+<summary> Update layers/meta-balena to cac0f39f8d2bc0cb22859786198a1f5caceb397b [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.4.6
+> ### (2026-12-22)
+> 
+> * fix kirstone exposure to cve-2026-13595 [Yann CARDAILLAC]
+> 
+
+</details>
+
 # v9.4.5
 ## (2026-12-21)
 
