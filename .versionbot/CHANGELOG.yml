@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone to 44815154e139d6ee68cd1e63428e3428dc9b5007
+      hash: c0b6ad2791031efee27a53ee822b48af2990dea0
+      body: Update product-os/flowzone
+      footer:
+        Changelog-entry: Update product-os/flowzone to 44815154e139d6ee68cd1e63428e3428dc9b5007
+        changelog-entry: Update product-os/flowzone to 44815154e139d6ee68cd1e63428e3428dc9b5007
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.7+rev2
+  title: ""
+  date: 2026-12-26T16:22:00.056Z
+- commits:
     - subject: Update balena-yocto-scripts to 7f2bff806127d9c41fe4ffe81426c11f64b38897
       hash: 2c3cb7085f1fea94f10c146da00693a6f5d610ce
       body: Update balena-yocto-scripts
