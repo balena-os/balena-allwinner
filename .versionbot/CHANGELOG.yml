@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone to aeb45b49336ea4d6cc288607f9c5dceb24b028db
+      hash: 0f48eb6403dbc53f275b07ec86a8e9c11862b258
+      body: Update product-os/flowzone
+      footer:
+        Changelog-entry: Update product-os/flowzone to aeb45b49336ea4d6cc288607f9c5dceb24b028db
+        changelog-entry: Update product-os/flowzone to aeb45b49336ea4d6cc288607f9c5dceb24b028db
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.7+rev3
+  title: ""
+  date: 2026-12-26T18:24:14.890Z
+- commits:
     - subject: Update product-os/flowzone to 44815154e139d6ee68cd1e63428e3428dc9b5007
       hash: c0b6ad2791031efee27a53ee822b48af2990dea0
       body: Update product-os/flowzone
