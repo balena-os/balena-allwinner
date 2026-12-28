@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+      hash: b37208a512a8ff82d004e342ec82ae83f423860b
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+        changelog-entry: Update balena-yocto-scripts to 2cc58c53756631b59ebd01df7f5f879e6bc1da4d
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update aws/aws-cli to v2.44.9
+              hash: 9c52677ffe21b2f1459efd47f9799ca99b23db62
+              body: |
+                Update aws/aws-cli from 2.41.2 to 2.44.9
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.45.3
+          title: ""
+          date: 2026-12-28T22:06:59.740Z
+  version: 9.4.7+rev5
+  title: ""
+  date: 2026-12-28T22:23:48.010Z
+- commits:
     - subject: Update product-os/flowzone to a054ee66b24d972e32648971a8650b12cd28a53e
       hash: 98350ceb29663296f25c2787d456bae7fc30ca1c
       body: Update product-os/flowzone
