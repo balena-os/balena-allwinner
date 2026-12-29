@@ -1,4 +1,36 @@
 - commits:
+    - subject: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
+      hash: 9c94c3ca463dbe3e8f0491ca321bf831dbdac7da
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
+        changelog-entry: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: fix verification of KERNEL_CERT during flashing
+              hash: 75a528192f21f011a8937e78ce592bcaa6d7c2fc
+              body: >
+                An empty KERNEL_CERT (no match in the kernel keyring) would
+                produce
+
+                echo "" | wc -l = 1, so a empty KERNEL_CERT would have let the
+
+                flashing of a non balenaOS happen.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+                signed-off-by: Yann CARDAILLAC <yann.cardaillac@balena.io>
+              author: Yann CARDAILLAC
+              nested: []
+          version: meta-balena-9.4.8
+          title: ""
+          date: 2026-12-29T14:03:19.804Z
+  version: 9.4.8
+  title: ""
+  date: 2026-12-29T14:36:38.987Z
+- commits:
     - subject: Update balena-yocto-scripts to 0d6da848b46e1b399fc46fc5e0abfa4a50140166
       hash: f145be3fe5554c08ebb0e4d1eac2e15392ce8cc2
       body: Update balena-yocto-scripts
