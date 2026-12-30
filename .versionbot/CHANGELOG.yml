@@ -1,4 +1,31 @@
 - commits:
+    - subject: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
+      hash: 7f57ec947026681325d28159e7635a9e6f075895
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
+        changelog-entry: Update layers/meta-balena to 9370f98a2c5d860fa59f7cefe36264ebe1392c7a
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "tests/disk-watchdog: Disable test on device which does not include
+                this component"
+              hash: 1b9a141abaa10c40f33447e1a5dfd380b967be30
+              body: ""
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alexandru Costache <alexandru@balena.io>
+                signed-off-by: Alexandru Costache <alexandru@balena.io>
+              author: Alexandru
+              nested: []
+          version: meta-balena-9.4.9
+          title: ""
+          date: 2026-12-30T10:30:25.219Z
+  version: 9.4.9
+  title: ""
+  date: 2026-12-30T12:33:03.231Z
+- commits:
     - subject: Update layers/meta-balena to 2d1e73a460b8ac2f9eb8afb529ce3a4f0fbdaa4e
       hash: 9c94c3ca463dbe3e8f0491ca321bf831dbdac7da
       body: Update layers/meta-balena
