@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update product-os/flowzone to 6b0383557dc25b4cc20cdd684eda00621a263c97
+      hash: 3f37a1e3b7a621ed17271f92eb17c6d64af9d067
+      body: Update product-os/flowzone
+      footer:
+        Changelog-entry: Update product-os/flowzone to 6b0383557dc25b4cc20cdd684eda00621a263c97
+        changelog-entry: Update product-os/flowzone to 6b0383557dc25b4cc20cdd684eda00621a263c97
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.4.10+rev1
+  title: ""
+  date: 2027-01-02T00:37:47.040Z
+- commits:
     - subject: Update layers/meta-balena to 26fca74fae34d273f7132daa204f4a1af21118ee
       hash: 28d528eefbbec1279247e2bb11842bf4a9459cc7
       body: Update layers/meta-balena
